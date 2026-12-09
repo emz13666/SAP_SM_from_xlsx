@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         SAP SM: XLSX → Incident (Выполненные работы)
 // @namespace    https://sapsm3.sap.metinvest.com/
-// @version      1.73
+// @version      1.74
 // @description  Переносит строки из листа "Выполненные работы" в SAP SM как инциденты AIC_OB_INCIDENT
 // @match        https://sapsm3.sap.metinvest.com/*
 // @match        https://sapsm3ci.sap.metinvest.com/*
@@ -189,9 +189,9 @@
         </label>
       </div>
       <div class="row">
-        <label><input type="checkbox" id="sm-step"/> пошагово (строки)</label>
-        <label style="margin-left:10px;color:#0a6ed1;font-weight:bold;"><input type="checkbox" id="sm-debugActions"/> ДЕТАЛЬНАЯ ОТЛАДКА</label>
-        <label style="margin-left:10px;"><input type="checkbox" id="sm-verboseLog" checked/> подробный лог</label>
+        <label><input type="checkbox" id="sm-step"/> пошагово </label>
+        <label style="margin-left:10px;color:#0a6ed1;font-weight:bold;"><input type="checkbox" id="sm-debugActions"/> детальная отладка</label>
+        <label style="margin-left:10px;"><input type="checkbox" id="sm-verboseLog" /> подробный лог</label>
       </div>
       <div class="row">
         <button id="sm-start" disabled>▶ Старт</button>
