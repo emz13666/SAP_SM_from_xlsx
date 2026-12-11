@@ -11,6 +11,8 @@
 // @grant        GM_setValue
 // @grant        GM_getValue
 // @run-at       document-idle
+// @downloadURL  https://raw.githubusercontent.com/emz13666/
+// @updateURL    https://raw.githubusercontent.com/emz13666/
 // ==/UserScript==
 
 (function () {
