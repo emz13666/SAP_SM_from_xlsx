@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         SAP SM: XLSX → Incident (Выполненные работы)
 // @namespace    https://sapsm3.sap.metinvest.com/
-// @version      1.74
+// @version      1.75
 // @description  Переносит строки из листа "Выполненные работы" в SAP SM как инциденты AIC_OB_INCIDENT
 // @match        https://sapsm3.sap.metinvest.com/*
 // @match        https://sapsm3ci.sap.metinvest.com/*
@@ -170,7 +170,7 @@
   panel.dataset.version = SCRIPT_VERSION;
   panel.innerHTML = `
     <h3 id="sm-title">
-      <span>SAP SM: XLSX → Incident (v${SCRIPT_VERSION})</span>
+      <span>v${SCRIPT_VERSION}</span>
       <span class="sm-hdr-btns">
         <button id="sm-copy-log" title="Копировать лог в буфер обмена">📋</button>
         <button id="sm-clear-log" title="Очистить лог">🗑</button>
